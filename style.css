@@ -1,0 +1,131 @@
+:root {
+  --bg: #0b1220;
+  --text: #e6f0ff;
+  --muted: #96a2b5;
+  --grad1: #06b6d4;
+  --grad2: #3b82f6;
+}
+
+* { box-sizing: border-box; margin:0; padding:0; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #0f172a;
+  padding: 12px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+}
+.logo { font-weight:700; text-decoration:none; color:var(--text); }
+.logo span { color: yellow; }
+nav a {
+  margin: 0 6px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+nav a:hover { color: var(--grad2); }
+
+/* ===== Hero ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+.typing-text span { color: var(--grad2); }
+.subtitle { color: var(--muted); margin: 12px 0; }
+.cta {
+  display:inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(90deg,var(--grad1),var(--grad2));
+  border-radius: 25px;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+/* ===== About / Projects Vertical ===== */
+.about, .projects {
+  padding: 50px 20px;
+  text-align:center;
+}
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid var(--grad2);
+  margin: 20px 0;
+}
+.vertical-info {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.info-block {
+  background:#121a2e;
+  border:1px solid #1f2a44;
+  border-radius:12px;
+  padding:20px;
+  width: 100%;
+  max-width: 500px;
+}
+.info-block h3 { margin-bottom:8px; }
+
+/* ===== Contact ===== */
+.contact {
+  padding: 50px 20px;
+  text-align:center;
+}
+form {
+  display:flex;
+  flex-direction:column;
+  gap: 12px;
+  max-width: 500px;
+  margin: auto;
+}
+input, textarea {
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #1f2a44;
+  background:#0f172a;
+  color:var(--text);
+}
+textarea { resize:none; }
+.socials { margin-top: 12px; }
+
+/* ===== Footer ===== */
+footer {
+  text-align:center;
+  padding: 20px;
+  border-top:1px solid #1f2a44;
+  color:var(--muted);
+}
+
+/* ===== Typing Animation ===== */
+.typing-text {
+  font-size: 2rem;
+  overflow: hidden;
+  border-right: .15em solid var(--grad2);
+  white-space: nowrap;
+  margin: 0 auto;
+  letter-spacing: .05em;
+  animation: typing 4s steps(25, end) infinite alternate, blink .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: var(--grad2) }
+}
